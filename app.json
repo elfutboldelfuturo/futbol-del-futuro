@@ -1,33 +1,72 @@
 {
   "expo": {
-    "name": "futbol-del-futuro",
+    "extra": {
+      "expoPublicSupabaseUrl": "https://fbkoqwgtjwicieiltmbd.supabase.co",
+      "expoPublicSupabaseAnonKey": "sb_publishable_FQXcbQwNSqZAeG8TrqUJow_un9s74Np",
+      "expoPublicGoogleClientId": "754032777695-3tr5qok2ihjgafoo17ussav8pppingfa.apps.googleusercontent.com",
+      "eas": {
+        "projectId": "2902ff9f-e609-4523-9b2c-a804be250bab"
+      }
+    },
+    "name": "Futbol del Futuro",
     "slug": "futbol-del-futuro",
+    "scheme": "futboldelfuturo",
     "version": "1.0.0",
+    "versionCode": 1,
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "icon": "./assets/LOGO NEGRO.png",
+    "userInterfaceStyle": "dark",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/LOGO NEGRO.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#121212"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.futboldelfuturo.app",
+      "buildNumber": "1"
     },
     "android": {
+      "package": "com.futboldelfuturo.app",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/LOGO NEGRO.png",
+        "backgroundColor": "#121212"
       },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.RECORD_AUDIO"
+      ],
       "edgeToEdgeEnabled": true
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/logo1.png",
+      "bundler": "metro",
+      "output": "static"
     },
     "plugins": [
       "expo-video",
-      "react-native-video"
+      "expo-localization",
+      "expo-web-browser",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La aplicación necesita acceso a tus fotos para subir imágenes de perfil.",
+          "cameraPermission": "La aplicación necesita acceso a tu cámara para tomar fotos."
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ]
     ]
   }
 }
